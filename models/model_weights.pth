@@ -1,0 +1,7 @@
+Model weights are not included in this local checkout.
+
+The original file was a Git LFS pointer for a 79928110-byte object:
+sha256:922ed943c1d592d77dfe43a7b0accf30ec578f4df7c51f7393732dfd2be2d95b
+
+Replace this placeholder with the actual trained model_weights.pth file before
+running model inference or training workflows that load saved weights.
